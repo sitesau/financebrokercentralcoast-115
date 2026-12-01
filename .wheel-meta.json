@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1047,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-115",
+  "project": "mortgage-broker-central-coast-investment-39d84ef00803ca6eaa0bc8",
+  "parent_t1_ref": "financebrokercentralcoast-156",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast investment",
+  "intended_url": "http://mortgage-broker-central-coast-investment-39d84ef00803ca6eaa0bc8.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "07bb2769ee470eff",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/mortgage-broker-central-coast-refinancing-cc3e4d4a7084511d164fc/",
+      "anchor": "more on mortgage broker central coast refinancing",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
